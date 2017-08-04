@@ -1,0 +1,1 @@
+line-height只适合单行文字居中，多行文字需要使用padding
